@@ -1,0 +1,15 @@
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<sev_verify_cbit>:	rdrand	%rdx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rcx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rcx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<extract_entropy>:	rdseed	%rcx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<extract_entropy>:	rdrand	%rdx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<kaslr_get_random_long>:	rdrand	%rax	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<cc_random_init>:	rdrand	%rsi	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<random_init_early>:	rdseed	%rcx	64	0
+linux-cachyos-dbg-7.3.6-1-x86_64_v4	usr/src/debug/linux-cachyos/vmlinux	<random_init_early>:	rdrand	%rdx	64	0

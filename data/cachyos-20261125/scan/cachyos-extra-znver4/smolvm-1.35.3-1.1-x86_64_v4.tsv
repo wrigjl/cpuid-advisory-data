@@ -1,0 +1,4 @@
+smolvm-1.35.3-1.1-x86_64_v4	usr/lib/smolvm/agent-rootfs/usr/lib/ossl-modules/legacy.so	<OSSL_provider_init@@Base-0x9e6>:	rdrand	%r10	64	1
+smolvm-1.35.3-1.1-x86_64_v4	usr/lib/smolvm/agent-rootfs/usr/lib/ossl-modules/legacy.so	<OSSL_provider_init@@Base-0x9e6>:	rdseed	%r10	64	1
+smolvm-1.35.3-1.1-x86_64_v4	usr/lib/smolvm/agent-rootfs/usr/lib/libcrypto.so.3	<CRYPTO_memcmp@@OPENSSL_3.0.0>:	rdrand	%r10	64	0
+smolvm-1.35.3-1.1-x86_64_v4	usr/lib/smolvm/agent-rootfs/usr/lib/libcrypto.so.3	<CRYPTO_memcmp@@OPENSSL_3.0.0>:	rdseed	%r10	64	0

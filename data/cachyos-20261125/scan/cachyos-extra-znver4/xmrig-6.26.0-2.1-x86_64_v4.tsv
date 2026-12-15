@@ -1,0 +1,5 @@
+xmrig-6.26.0-2.1-x86_64_v4	usr/bin/xmrig	<.text>:	rdrand	%eax	32	1
+xmrig-6.26.0-2.1-x86_64_v4	usr/bin/xmrig	<.text>:	rdseed	%eax	32	1
+xmrig-6.26.0-2.1-x86_64_v4	usr/bin/xmrig	<.text>:	rdseed	%eax	32	1
+xmrig-6.26.0-2.1-x86_64_v4	usr/bin/xmrig	<.text>:	rdseed	%eax	32	1
+xmrig-6.26.0-2.1-x86_64_v4	usr/bin/xmrig	<.text>:	rdseed	%eax	32	1

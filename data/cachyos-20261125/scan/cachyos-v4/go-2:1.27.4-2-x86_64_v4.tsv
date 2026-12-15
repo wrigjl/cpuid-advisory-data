@@ -1,0 +1,2 @@
+go-2:1.27.4-2-x86_64_v4	usr/lib/go/src/crypto/internal/boring/syso/goboringcrypto_linux_amd64.syso	<CRYPTO_rdrand>:	rdrand	%rdx	64	0
+go-2:1.27.4-2-x86_64_v4	usr/lib/go/src/crypto/internal/boring/syso/goboringcrypto_linux_amd64.syso	<CRYPTO_rdrand_multiple8_buf>:	rdrand	%rcx	64	0

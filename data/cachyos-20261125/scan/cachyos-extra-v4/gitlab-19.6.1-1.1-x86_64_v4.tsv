@@ -1,0 +1,5 @@
+gitlab-19.6.1-1.1-x86_64_v4	usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/extensions/x86_64-linux/3.4.0/grpc-1.81.1/grpc/grpc_c.so	<Init_grpc_c@@grpc_1.0>:	rdrand	%eax	32	1
+gitlab-19.6.1-1.1-x86_64_v4	usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/extensions/x86_64-linux/3.4.0/grpc-1.81.1/grpc/grpc_c.so	<Init_grpc_c@@grpc_1.0>:	rdseed	%eax	32	1
+gitlab-19.6.1-1.1-x86_64_v4	usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/extensions/x86_64-linux/3.4.0/grpc-1.81.1/grpc/grpc_c.so	<Init_grpc_c@@grpc_1.0>:	rdseed	%eax	32	1
+gitlab-19.6.1-1.1-x86_64_v4	usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/extensions/x86_64-linux/3.4.0/grpc-1.81.1/grpc/grpc_c.so	<Init_grpc_c@@grpc_1.0>:	rdseed	%eax	32	1
+gitlab-19.6.1-1.1-x86_64_v4	usr/share/webapps/gitlab/vendor/bundle/ruby/3.4.0/extensions/x86_64-linux/3.4.0/grpc-1.81.1/grpc/grpc_c.so	<Init_grpc_c@@grpc_1.0>:	rdseed	%eax	32	1

@@ -1,0 +1,5 @@
+kfr-7.2.0-1.1-x86_64_v4	usr/lib/libkfr_capi.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+kfr-7.2.0-1.1-x86_64_v4	usr/lib/libkfr_capi.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+kfr-7.2.0-1.1-x86_64_v4	usr/lib/libkfr_capi.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+kfr-7.2.0-1.1-x86_64_v4	usr/lib/libkfr_capi.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+kfr-7.2.0-1.1-x86_64_v4	usr/lib/libkfr_capi.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

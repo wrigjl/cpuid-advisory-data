@@ -1,0 +1,16 @@
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libcudadebugger.so.620.73.04	<DebugAgentMain@@Base>:	rdrand	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libcudadebugger.so.620.73.04	<DebugAgentMain@@Base>:	rdseed	%edx	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-ngx.so.620.73.04	<NVSDK_NGX_UpdateFeature@@Base>:	rdrand	%r10	64	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-ngx.so.620.73.04	<NVSDK_NGX_UpdateFeature@@Base>:	rdseed	%r10	64	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdrand	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%edx	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%edx	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdrand	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%edx	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%eax	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/lib/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%edx	32	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/bin/nvidia-ngx-updater	<.text>:	rdrand	%r10	64	1
+nvidia-utils-620.73.04-1-x86_64_v4	usr/bin/nvidia-ngx-updater	<.text>:	rdseed	%r10	64	1

@@ -1,0 +1,5 @@
+libretro-mame-20261009.123435.g5f5a07748ce5-1.1-x86_64_v4	usr/lib/libretro/mame_libretro.so	<retro_deinit@@Base>:	rdrand	%eax	32	1
+libretro-mame-20261009.123435.g5f5a07748ce5-1.1-x86_64_v4	usr/lib/libretro/mame_libretro.so	<retro_deinit@@Base>:	rdseed	%eax	32	1
+libretro-mame-20261009.123435.g5f5a07748ce5-1.1-x86_64_v4	usr/lib/libretro/mame_libretro.so	<retro_deinit@@Base>:	rdseed	%eax	32	1
+libretro-mame-20261009.123435.g5f5a07748ce5-1.1-x86_64_v4	usr/lib/libretro/mame_libretro.so	<retro_deinit@@Base>:	rdseed	%eax	32	1
+libretro-mame-20261009.123435.g5f5a07748ce5-1.1-x86_64_v4	usr/lib/libretro/mame_libretro.so	<retro_deinit@@Base>:	rdseed	%eax	32	1

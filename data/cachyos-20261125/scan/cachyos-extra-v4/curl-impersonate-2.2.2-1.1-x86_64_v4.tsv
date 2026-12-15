@@ -1,0 +1,4 @@
+curl-impersonate-2.2.2-1.1-x86_64_v4	usr/lib/libcurl-impersonate.so.4.8.0	<nghttp3_qpack_decoder_read_request@@Base>:	rdrand	%rdx	64	0
+curl-impersonate-2.2.2-1.1-x86_64_v4	usr/lib/libcurl-impersonate.so.4.8.0	<nghttp3_qpack_decoder_read_request@@Base>:	rdrand	%rcx	64	0
+curl-impersonate-2.2.2-1.1-x86_64_v4	usr/bin/curl-impersonate	<.text>:	rdrand	%rdx	64	1
+curl-impersonate-2.2.2-1.1-x86_64_v4	usr/bin/curl-impersonate	<.text>:	rdrand	%rcx	64	1

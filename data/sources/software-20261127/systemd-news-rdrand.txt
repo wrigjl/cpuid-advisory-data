@@ -1,0 +1,43 @@
+Excerpt from systemd NEWS file
+Source: https://github.com/systemd/systemd/blob/359640e02f007e2be893bed06dd47b2d069f3d7a/NEWS
+Commit: 359640e02f007e2be893bed06dd47b2d069f3d7a (main, fetched 2026-06-04)
+Extracted: entries documenting systemd's adoption, environment-variable workaround,
+and removal of internal RDRAND usage (versions 240, 247, 251).
+
+==========================================================================
+CHANGES WITH 240 (excerpt) -- introduction of internal RDRAND use:
+==========================================================================
+        * On x86-64 systemd will now prefer using the RDRAND processor
+          instruction over /dev/urandom whenever it requires randomness that
+          neither has to be crypto-grade nor should be reproducible. This
+          should substantially reduce the amount of entropy systemd requests
+          from the kernel during initialization on such systems, though not
+          reduce it to zero. (Why not zero? systemd still needs to allocate
+          UUIDs and such uniquely, which require high-quality randomness.)
+
+
+==========================================================================
+CHANGES WITH 247 (excerpt) -- SYSTEMD_RDRAND env variable workaround:
+==========================================================================
+        * If the SYSTEMD_RDRAND environment variable is set to "0", systemd will
+          not use the RDRAND CPU instruction. This is useful in environments
+          such as replay debuggers where non-deterministic behaviour is not
+          desirable.
+
+
+==========================================================================
+CHANGES WITH 251 (excerpt) -- removal of internal RDRAND use:
+==========================================================================
+        * All kernels supported by systemd mix bytes returned by RDRAND (or
+          similar) into the entropy pool at early boot. This means that on
+          those systems, even if /dev/urandom is not yet initialized, it still
+          returns bytes that are of at least RDRAND quality. For that reason,
+          we no longer have reason to invoke RDRAND from systemd itself, which
+          has historically been a source of bugs. Furthermore, kernels ≥5.6
+          provide the getrandom(GRND_INSECURE) interface for returning random
+          bytes before the entropy pool is initialized without warning into
+          kmsg, which is what we attempt to use if available. systemd's direct
+          usage of RDRAND has been removed. x86 systems ≥Broadwell that are
+          running an older kernel may experience kmsg warnings that were not
+          seen with 250. For newer kernels, non-x86 systems, or older x86
+          systems, there should be no visible changes.

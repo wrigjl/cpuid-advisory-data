@@ -1,0 +1,1 @@
+gst-plugin-burn-0.15.4-2.1-x86_64_v4	usr/lib/gstreamer-1.0/libgstburn.so	<gst_plugin_burn_register@@Base>:	rdrand	%rcx	64	1

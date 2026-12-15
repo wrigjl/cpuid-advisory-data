@@ -1,0 +1,1 @@
+cargo-generate-0.25.1-2.1-x86_64_v4	usr/bin/cargo-generate	<.text>:	rdrand	%rcx	64	1

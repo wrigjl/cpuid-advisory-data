@@ -1,0 +1,11 @@
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<botan_x509_cert_permitted_name_constraints_count@@Base>:	rdseed	%ebx	32	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0
+botan-3.14.1-1.1-x86_64_v4	usr/lib/libbotan-3.so.14.14.1	<_ZN5Botan5HWRNG4readEv@@Base>:	rdrand	%rax	64	0

@@ -1,0 +1,34 @@
+# kiriko with clearcpuid=rdseed, 2026-11-26T19:58:45-07:00
+Linux kiriko 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=UUID=516beb70-d2b1-44ac-bf19-15d306bf5cc9 ro quiet clearcpuid=rdseed
+model name	: 13th Gen Intel(R) Core(TM) i5-13600H
+microcode	: 0x6134
+kernel flags: rdrand cpuid_fault 
+taint: 516
+## dmesg
+[    0.000000] Command line: BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=UUID=516beb70-d2b1-44ac-bf19-15d306bf5cc9 ro quiet clearcpuid=rdseed
+[    0.000000] Clearing CPUID bits: rdseed
+[    0.016553] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=UUID=516beb70-d2b1-44ac-bf19-15d306bf5cc9 ro quiet clearcpuid=rdseed
+[    0.079182] cpuidle: using governor ladder
+[    0.079182] cpuidle: using governor menu
+[    1.822715] CPU: 2 UID: 0 PID: 298 Comm: (udev-worker) Tainted: G S                 6.12.118+deb13-amd64 #1  Debian 6.12.118-1
+[    1.822718] Tainted: [S]=CPU_OUT_OF_SPEC
+[    1.823394] CPU: 2 UID: 0 PID: 298 Comm: (udev-worker) Tainted: G S      W          6.12.118+deb13-amd64 #1  Debian 6.12.118-1
+[    1.823396] Tainted: [S]=CPU_OUT_OF_SPEC, [W]=WARN
+097ce5224747d2e73d1d5a8b1a2bcb152198d835bf4c0547fc06617c5dc32025  ~/turin-probe/cpuid_free_probe
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:4  sample=0xaaaaaaaaaaaa71dc
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000003608b438
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xce525d00b6e83027
+  rdseed16  CPUID=1  EXECUTES  CF=1:50507 CF=0:149493  CF1-but-zero:0  sample=0xaaaaaaaaaaaad45d
+  rdseed32  CPUID=1  EXECUTES  CF=1:50496 CF=0:149504  CF1-but-zero:0  sample=0x00000000a2c3be03
+  rdseed64  CPUID=1  EXECUTES  CF=1:50476 CF=0:149524  CF1-but-zero:0  sample=0x7ceac0d179d898e0
+
+## notes (added on the Mac)
+- Booted once via a GRUB one-shot entry (next_entry); entry removed
+  and grub.cfg regenerated afterwards.
+- taint 516 = S (CPU_OUT_OF_SPEC, set by clearcpuid) + W. The W is an
+  i915 intel_bios_init WARN that also occurs on normal boots (journal of
+  the previous boot, 2026-11-23), unrelated to this test.
+- Probe binary: same static build as the AWS run (sha256 above).

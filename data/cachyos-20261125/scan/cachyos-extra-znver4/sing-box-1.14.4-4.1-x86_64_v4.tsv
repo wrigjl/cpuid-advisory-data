@@ -1,0 +1,2 @@
+sing-box-1.14.4-4.1-x86_64_v4	usr/bin/sing-box	<crosscall2@@Base>:	rdrand	%rdx	64	1
+sing-box-1.14.4-4.1-x86_64_v4	usr/bin/sing-box	<crosscall2@@Base>:	rdrand	%rcx	64	1

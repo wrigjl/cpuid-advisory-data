@@ -1,0 +1,5 @@
+lua-language-server-3.19.2-1.1-x86_64_v4	usr/lib/lua-language-server/bin/lua-language-server	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+lua-language-server-3.19.2-1.1-x86_64_v4	usr/lib/lua-language-server/bin/lua-language-server	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+lua-language-server-3.19.2-1.1-x86_64_v4	usr/lib/lua-language-server/bin/lua-language-server	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+lua-language-server-3.19.2-1.1-x86_64_v4	usr/lib/lua-language-server/bin/lua-language-server	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+lua-language-server-3.19.2-1.1-x86_64_v4	usr/lib/lua-language-server/bin/lua-language-server	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

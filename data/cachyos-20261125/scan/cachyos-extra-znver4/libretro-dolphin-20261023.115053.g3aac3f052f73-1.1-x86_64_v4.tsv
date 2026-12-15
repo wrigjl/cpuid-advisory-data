@@ -1,0 +1,5 @@
+libretro-dolphin-20261023.115053.g3aac3f052f73-1.1-x86_64_v4	usr/lib/libretro/dolphin_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+libretro-dolphin-20261023.115053.g3aac3f052f73-1.1-x86_64_v4	usr/lib/libretro/dolphin_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-dolphin-20261023.115053.g3aac3f052f73-1.1-x86_64_v4	usr/lib/libretro/dolphin_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-dolphin-20261023.115053.g3aac3f052f73-1.1-x86_64_v4	usr/lib/libretro/dolphin_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-dolphin-20261023.115053.g3aac3f052f73-1.1-x86_64_v4	usr/lib/libretro/dolphin_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

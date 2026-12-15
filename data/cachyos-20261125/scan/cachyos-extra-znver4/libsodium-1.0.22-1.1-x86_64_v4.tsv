@@ -1,0 +1,2 @@
+libsodium-1.0.22-1.1-x86_64_v4	usr/lib/libsodium.so.26.4.0	<crypto_aead_aes256gcm_is_available@@Base>:	rdrand	%eax	32	0
+libsodium-1.0.22-1.1-x86_64_v4	usr/lib/libsodium.so.26.4.0	<crypto_aead_aes256gcm_is_available@@Base>:	rdrand	%eax	32	0

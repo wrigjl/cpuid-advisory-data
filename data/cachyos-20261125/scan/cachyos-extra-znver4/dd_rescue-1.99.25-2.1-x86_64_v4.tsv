@@ -1,0 +1,4 @@
+dd_rescue-1.99.25-2.1-x86_64_v4	usr/bin/dd_rescue	<probe_rdrand@@Base>:	rdrand	%eax	32	0
+dd_rescue-1.99.25-2.1-x86_64_v4	usr/bin/dd_rescue	<probe_vaes@@Base>:	rdrand	%eax	32	0
+dd_rescue-1.99.25-2.1-x86_64_v4	usr/bin/dd_rescue	<rdrand32@@Base>:	rdrand	%eax	32	0
+dd_rescue-1.99.25-2.1-x86_64_v4	usr/bin/dd_rescue	<rdrand64@@Base>:	rdrand	%rax	64	0

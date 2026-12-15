@@ -1,0 +1,46 @@
+kernel 6.12.118+deb13-amd64
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+intel-microcode 3.20260925.1~deb13u1
+##### host: kiriko  13th Gen Intel(R) Core(TM) i5-13600H ucode  0x6134
+##### NATIVE
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:1  sample=0xaaaaaaaaaaaa3141
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000003bc9d2c4
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xd49d79077cf777d6
+  rdseed16  CPUID=1  EXECUTES  CF=1:50165 CF=0:149835  CF1-but-zero:1  sample=0xaaaaaaaaaaaa0098
+  rdseed32  CPUID=1  EXECUTES  CF=1:50168 CF=0:149832  CF1-but-zero:0  sample=0x00000000e2acf916
+  rdseed64  CPUID=1  EXECUTES  CF=1:50148 CF=0:149852  CF1-but-zero:0  sample=0xbb055c6d74b64cb4
+##### KVM guest -cpu host
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:6  sample=0xaaaaaaaaaaaa6eb2
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000d2606f9d
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xcb58dc8f68255ae7
+  rdseed16  CPUID=1  EXECUTES  CF=1:51105 CF=0:148895  CF1-but-zero:0  sample=0xaaaaaaaaaaaa09e3
+  rdseed32  CPUID=1  EXECUTES  CF=1:51116 CF=0:148884  CF1-but-zero:0  sample=0x000000002fed4595
+  rdseed64  CPUID=1  EXECUTES  CF=1:51092 CF=0:148908  CF1-but-zero:0  sample=0x9e1677ee62ba3ce9
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:3  sample=0xaaaaaaaaaaaa3ad0
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000d778e5fc
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x2b424e133328b033
+  rdseed16  CPUID=0  #UD  (instruction not present / disabled)
+  rdseed32  CPUID=0  #UD  (instruction not present / disabled)
+  rdseed64  CPUID=0  #UD  (instruction not present / disabled)
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdrand,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=0 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=0  #UD  (instruction not present / disabled)
+  rdrand32  CPUID=0  #UD  (instruction not present / disabled)
+  rdrand64  CPUID=0  #UD  (instruction not present / disabled)
+  rdseed16  CPUID=0  #UD  (instruction not present / disabled)
+  rdseed32  CPUID=0  #UD  (instruction not present / disabled)
+  rdseed64  CPUID=0  #UD  (instruction not present / disabled)
+PROBE-EXIT 0

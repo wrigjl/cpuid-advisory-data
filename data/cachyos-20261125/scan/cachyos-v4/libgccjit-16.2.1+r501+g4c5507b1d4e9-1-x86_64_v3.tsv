@@ -1,0 +1,5 @@
+libgccjit-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/libgccjit.so.0.0.1	<gcc_jit_block_end_with_switch@@LIBGCCJIT_ABI_3>:	rdrand	%eax	32	1
+libgccjit-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/libgccjit.so.0.0.1	<gcc_jit_block_end_with_switch@@LIBGCCJIT_ABI_3>:	rdseed	%eax	32	1
+libgccjit-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/libgccjit.so.0.0.1	<gcc_jit_block_end_with_switch@@LIBGCCJIT_ABI_3>:	rdseed	%eax	32	1
+libgccjit-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/libgccjit.so.0.0.1	<gcc_jit_block_end_with_switch@@LIBGCCJIT_ABI_3>:	rdseed	%eax	32	1
+libgccjit-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/libgccjit.so.0.0.1	<gcc_jit_block_end_with_switch@@LIBGCCJIT_ABI_3>:	rdseed	%eax	32	1

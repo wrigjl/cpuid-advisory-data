@@ -1,0 +1,4 @@
+ntpd-rs-1.9.0-1.1-x86_64_v4	usr/bin/ntp-ctl	<.text>:	rdrand	%rcx	64	1
+ntpd-rs-1.9.0-1.1-x86_64_v4	usr/bin/ntp-daemon	<.text>:	rdrand	%r10	64	1
+ntpd-rs-1.9.0-1.1-x86_64_v4	usr/bin/ntp-daemon	<.text>:	rdseed	%r10	64	1
+ntpd-rs-1.9.0-1.1-x86_64_v4	usr/bin/ntp-daemon	<.text>:	rdrand	%rcx	64	1

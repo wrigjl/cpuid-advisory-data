@@ -1,0 +1,20 @@
+microcode	: 0xb404024
+2026-10-15T21:29:27-06:00
+rdseed_stress: 16 cores, 32 cpus, eaters 26.1 GiB total (90% of 29.0 GiB)
+A0  rdseed32 mem=off  30s tries=16064512 cf1=1023405 (6.4%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+    memory populated
+B1  rdseed32 mem=on   60s tries=32022528 cf1=2027390 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+B2  rdseed16 mem=on   60s tries=32006144 cf1=2020660 (6.3%) cf1zero=25 (0.0012% of cf1; chance ~30.83)
+B3  rdseed64 mem=on   60s tries=16008192 cf1=25848 (0.2%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+B4  rdrand32 mem=on   30s tries=26716994560 cf1=26716994560 (100.0%) cf1zero=7 (0.0000% of cf1; chance ~6.22)
+      cpu2 cf1zero=1 of cf1=1718355968
+      cpu4 cf1zero=1 of cf1=1725934592
+      cpu6 cf1zero=1 of cf1=1727993856
+      cpu7 cf1zero=1 of cf1=1720810496
+      cpu8 cf1zero=1 of cf1=1612699648
+      cpu10 cf1zero=1 of cf1=1620954112
+      cpu13 cf1zero=1 of cf1=1613625344
+rc=0
+2026-10-15T21:33:31-06:00
+               total        used        free      shared  buff/cache   available
+Mem:           29742        1372       27622           7        1129       28370

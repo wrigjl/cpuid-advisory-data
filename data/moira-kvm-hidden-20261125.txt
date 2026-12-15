@@ -1,0 +1,46 @@
+kernel 6.12.118+deb13-amd64
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+amd64-microcode 3.20250311.1
+##### host: moira  AMD Ryzen 9 7940HS w/ Radeon 780M Graphics ucode  0xa704107
+##### NATIVE
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:4  sample=0xaaaaaaaaaaaa2514
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000008dae259f
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x15d4c531fb2fe86b
+  rdseed16  CPUID=1  EXECUTES  CF=1:52120 CF=0:147880  CF1-but-zero:1  sample=0xaaaaaaaaaaaa00b3
+  rdseed32  CPUID=1  EXECUTES  CF=1:51729 CF=0:148271  CF1-but-zero:0  sample=0x00000000b144728c
+  rdseed64  CPUID=1  EXECUTES  CF=1:38320 CF=0:161680  CF1-but-zero:0  sample=0x6ff42c58bd7c7fe6
+##### KVM guest -cpu host
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:2  sample=0xaaaaaaaaaaaa2a32
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000b0096fea
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x574db6c2ba5b5186
+  rdseed16  CPUID=1  EXECUTES  CF=1:51812 CF=0:148188  CF1-but-zero:0  sample=0xaaaaaaaaaaaa4084
+  rdseed32  CPUID=1  EXECUTES  CF=1:51779 CF=0:148221  CF1-but-zero:0  sample=0x0000000058eabe19
+  rdseed64  CPUID=1  EXECUTES  CF=1:38463 CF=0:161537  CF1-but-zero:0  sample=0xe3e2623469c65865
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:2  sample=0xaaaaaaaaaaaa4407
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000007ff71d9a
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x72ab284663da1a97
+  rdseed16  CPUID=0  EXECUTES  CF=1:52241 CF=0:147759  CF1-but-zero:1  sample=0xaaaaaaaaaaaa25d0
+  rdseed32  CPUID=0  EXECUTES  CF=1:51813 CF=0:148187  CF1-but-zero:0  sample=0x00000000a44ace0f
+  rdseed64  CPUID=0  EXECUTES  CF=1:38523 CF=0:161477  CF1-but-zero:0  sample=0xaeb4e6e9f2819d00
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdrand,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..ccpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=0 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:1  sample=0xaaaaaaaaaaaa9f6c
+  rdrand32  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000c7985398
+  rdrand64  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xd926cd95565ea4fb
+  rdseed16  CPUID=0  EXECUTES  CF=1:51712 CF=0:148288  CF1-but-zero:1  sample=0xaaaaaaaaaaaaf365
+  rdseed32  CPUID=0  EXECUTES  CF=1:51863 CF=0:148137  CF1-but-zero:0  sample=0x00000000aee86815
+  rdseed64  CPUID=0  EXECUTES  CF=1:38426 CF=0:161574  CF1-but-zero:0  sample=0xb6cb7163c4256ee6
+PROBE-EXIT 0

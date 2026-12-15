@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use these measurements or tools, please cite them as below.
+title: >-
+  cpuid-advisory-data: Measurements and Tools for "CPUID Is Advisory:
+  Hiding a Faulty Hardware RNG Instruction Does Not Disable It"
+type: dataset
+authors:
+  - family-names: Wright
+    given-names: Jason L.
+    affiliation: Idaho State University
+    orcid: "https://orcid.org/0000-0002-6443-1681"
+  - family-names: Baldwin
+    given-names: Thomas L.
+    affiliation: Idaho State University
+    orcid: "https://orcid.org/0009-0007-9273-6291"
+license: BSD-2-Clause
+repository-code: "https://github.com/wrigjl/cpuid-advisory-data"
+keywords:
+  - RDSEED
+  - RDRAND
+  - CPUID
+  - AMD-SB-7055

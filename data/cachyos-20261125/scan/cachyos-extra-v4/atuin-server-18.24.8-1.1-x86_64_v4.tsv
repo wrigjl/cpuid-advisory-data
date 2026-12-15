@@ -1,0 +1,2 @@
+atuin-server-18.24.8-1.1-x86_64_v4	usr/bin/atuin-server	<.text>:	rdrand	%r10	64	1
+atuin-server-18.24.8-1.1-x86_64_v4	usr/bin/atuin-server	<.text>:	rdseed	%r10	64	1

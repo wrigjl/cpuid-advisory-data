@@ -1,0 +1,49 @@
+kernel 6.12.86+deb13-amd64
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+amd64-microcode 3.20250311.1 (held)
+##### host: ilari  AMD Ryzen 9 9955HX 16-Core Processor ucode  0xb404024
+##### NATIVE
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:3  sample=0xaaaaaaaaaaaa99e2
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x0000000035e25eab
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xa79768f93f068444
+  rdseed16  CPUID=0  EXECUTES  CF=1:54234 CF=0:145766  CF1-but-zero:2  sample=0xaaaaaaaaaaaadc1f
+  rdseed32  CPUID=0  EXECUTES  CF=1:54769 CF=0:145231  CF1-but-zero:0  sample=0x0000000027116e34
+  rdseed64  CPUID=0  EXECUTES  CF=1:41234 CF=0:158766  CF1-but-zero:0  sample=0xa8bfb83f2d42ee11
+##### KVM guest -cpu host
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..c[    0.034384] RDSEED32 is broken. Disabling the corresponding CPUID bit.
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:1  sample=0xaaaaaaaaaaaac798
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000003f1f110c
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xc512cdd103d02a1b
+  rdseed16  CPUID=0  EXECUTES  CF=1:54853 CF=0:145147  CF1-but-zero:0  sample=0xaaaaaaaaaaaa11d1
+  rdseed32  CPUID=0  EXECUTES  CF=1:54163 CF=0:145837  CF1-but-zero:0  sample=0x000000005fd81f5b
+  rdseed64  CPUID=0  EXECUTES  CF=1:41158 CF=0:158842  CF1-but-zero:0  sample=0xc776f527c2bf4093
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..c[    0.034571] RDSEED32 is broken. Disabling the corresponding CPUID bit.
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:2  sample=0xaaaaaaaaaaaa0792
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000e19a7dc4
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xca03c35eed5db858
+  rdseed16  CPUID=0  EXECUTES  CF=1:54816 CF=0:145184  CF1-but-zero:0  sample=0xaaaaaaaaaaaaf9ec
+  rdseed32  CPUID=0  EXECUTES  CF=1:54919 CF=0:145081  CF1-but-zero:0  sample=0x000000000f1c70f5
+  rdseed64  CPUID=0  EXECUTES  CF=1:40684 CF=0:159316  CF1-but-zero:0  sample=0x4af022f47d57d9a6
+PROBE-EXIT 0
+##### KVM guest -cpu host,-rdrand,-rdseed
+cSeaBIOS (version 1.16.3-debian-1.16.3-2)
+Booting from ROM..c[    0.038670] RDSEED32 is broken. Disabling the corresponding CPUID bit.
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=0 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xaaaaaaaaaaaa4d53
+  rdrand32  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x0000000012867285
+  rdrand64  CPUID=0  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x94dd650f5ec5adfe
+  rdseed16  CPUID=0  EXECUTES  CF=1:54934 CF=0:145066  CF1-but-zero:1  sample=0xaaaaaaaaaaaa8e36
+  rdseed32  CPUID=0  EXECUTES  CF=1:54458 CF=0:145542  CF1-but-zero:0  sample=0x000000004f136674
+  rdseed64  CPUID=0  EXECUTES  CF=1:41098 CF=0:158902  CF1-but-zero:0  sample=0xeb0ba9d2607a0ac9
+PROBE-EXIT 0

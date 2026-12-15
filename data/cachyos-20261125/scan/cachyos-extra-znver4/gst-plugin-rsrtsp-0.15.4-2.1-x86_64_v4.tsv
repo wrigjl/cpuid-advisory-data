@@ -1,0 +1,1 @@
+gst-plugin-rsrtsp-0.15.4-2.1-x86_64_v4	usr/lib/gstreamer-1.0/libgstrsrtsp.so	<gst_plugin_rsrtsp_register@@Base>:	rdrand	%rcx	64	1

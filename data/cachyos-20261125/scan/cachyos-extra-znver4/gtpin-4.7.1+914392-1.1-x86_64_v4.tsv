@@ -1,0 +1,10 @@
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/Pin/intel64/pinrt/bin/pind	<.text>:	rdrand	%eax	32	1
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/Pin/intel64/pinrt/bin/pind	<.text>:	rdseed	%eax	32	1
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/Pin/intel64/pinrt/bin/pind	<.text>:	rdseed	%edx	32	1
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/Pin/intel64/pinrt/bin/pind	<.text>:	rdseed	%eax	32	1
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/Pin/intel64/pinrt/bin/pind	<.text>:	rdseed	%edx	32	1
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/CppLib/intel64/libstdc++.so.6	<__once_proxy@@GLIBCXX_3.4.11>:	rdrand	%eax	32	0
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/CppLib/intel64/libstdc++.so.6	<__once_proxy@@GLIBCXX_3.4.11>:	rdseed	%edx	32	0
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/CppLib/intel64/libstdc++.so.6	<__once_proxy@@GLIBCXX_3.4.11>:	rdseed	%edx	32	0
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/CppLib/intel64/libstdc++.so.6	<__once_proxy@@GLIBCXX_3.4.11>:	rdseed	%eax	32	0
+gtpin-4.7.1+914392-1.1-x86_64_v4	opt/intel/Profilers/CppLib/intel64/libstdc++.so.6	<__once_proxy@@GLIBCXX_3.4.11>:	rdseed	%eax	32	0

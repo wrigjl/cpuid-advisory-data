@@ -1,0 +1,1 @@
+objdiff-3.8.3-1.1-x86_64_v4	usr/bin/objdiff	<.text>:	rdrand	%rcx	64	1

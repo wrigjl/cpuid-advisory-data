@@ -1,0 +1,5 @@
+libretro-play-20261022.144909.g505dac73149f-1.1-x86_64_v4	usr/lib/libretro/play_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+libretro-play-20261022.144909.g505dac73149f-1.1-x86_64_v4	usr/lib/libretro/play_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-play-20261022.144909.g505dac73149f-1.1-x86_64_v4	usr/lib/libretro/play_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-play-20261022.144909.g505dac73149f-1.1-x86_64_v4	usr/lib/libretro/play_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+libretro-play-20261022.144909.g505dac73149f-1.1-x86_64_v4	usr/lib/libretro/play_libretro.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

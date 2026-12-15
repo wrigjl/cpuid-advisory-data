@@ -1,0 +1,1 @@
+cargo-msrv-0.19.6-1.1-x86_64_v4	usr/bin/cargo-msrv	<.text>:	rdrand	%rcx	64	1

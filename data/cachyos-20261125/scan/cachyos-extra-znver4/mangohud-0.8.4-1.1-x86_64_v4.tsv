@@ -1,0 +1,15 @@
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud.so	<vkNegotiateLoaderLayerInterfaceVersion@@Base>:	rdrand	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud.so	<vkNegotiateLoaderLayerInterfaceVersion@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud.so	<vkNegotiateLoaderLayerInterfaceVersion@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud.so	<vkNegotiateLoaderLayerInterfaceVersion@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud.so	<vkNegotiateLoaderLayerInterfaceVersion@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud_opengl.so	<glXGetProcAddressARB@@Base>:	rdrand	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud_opengl.so	<glXGetProcAddressARB@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud_opengl.so	<glXGetProcAddressARB@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud_opengl.so	<glXGetProcAddressARB@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/lib/mangohud/libMangoHud_opengl.so	<glXGetProcAddressARB@@Base>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/bin/mangoapp	<.text>:	rdrand	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/bin/mangoapp	<.text>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/bin/mangoapp	<.text>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/bin/mangoapp	<.text>:	rdseed	%eax	32	1
+mangohud-0.8.4-1.1-x86_64_v4	usr/bin/mangoapp	<.text>:	rdseed	%eax	32	1

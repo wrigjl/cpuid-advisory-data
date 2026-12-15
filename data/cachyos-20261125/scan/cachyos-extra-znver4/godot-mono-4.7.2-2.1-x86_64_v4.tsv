@@ -1,0 +1,5 @@
+godot-mono-4.7.2-2.1-x86_64_v4	usr/lib/godot-mono/godot.linuxbsd.editor.x86_64.mono	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+godot-mono-4.7.2-2.1-x86_64_v4	usr/lib/godot-mono/godot.linuxbsd.editor.x86_64.mono	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+godot-mono-4.7.2-2.1-x86_64_v4	usr/lib/godot-mono/godot.linuxbsd.editor.x86_64.mono	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+godot-mono-4.7.2-2.1-x86_64_v4	usr/lib/godot-mono/godot.linuxbsd.editor.x86_64.mono	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+godot-mono-4.7.2-2.1-x86_64_v4	usr/lib/godot-mono/godot.linuxbsd.editor.x86_64.mono	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

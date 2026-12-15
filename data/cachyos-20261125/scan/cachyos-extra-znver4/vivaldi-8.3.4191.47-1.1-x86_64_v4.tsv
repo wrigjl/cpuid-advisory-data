@@ -1,0 +1,4 @@
+vivaldi-8.3.4191.47-1.1-x86_64_v4	opt/vivaldi/vivaldi-bin	<__libc_realloc@@Base>:	rdrand	%rdx	64	0
+vivaldi-8.3.4191.47-1.1-x86_64_v4	opt/vivaldi/vivaldi-bin	<__libc_realloc@@Base>:	rdrand	%rcx	64	0
+vivaldi-8.3.4191.47-1.1-x86_64_v4	opt/vivaldi/chrome_crashpad_handler	<_start@@Base>:	rdrand	%rdx	64	0
+vivaldi-8.3.4191.47-1.1-x86_64_v4	opt/vivaldi/chrome_crashpad_handler	<_start@@Base>:	rdrand	%rcx	64	0

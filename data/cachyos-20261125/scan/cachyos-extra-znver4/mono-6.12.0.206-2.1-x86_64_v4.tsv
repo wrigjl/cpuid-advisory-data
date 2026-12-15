@@ -1,0 +1,2 @@
+mono-6.12.0.206-2.1-x86_64_v4	usr/lib/libmono-btls-shared.so	<mono_btls_x509_print@@Base>:	rdrand	%rcx	64	0
+mono-6.12.0.206-2.1-x86_64_v4	usr/lib/libmono-btls-shared.so	<mono_btls_x509_print@@Base>:	rdrand	%rcx	64	0

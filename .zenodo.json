@@ -1,0 +1,41 @@
+{
+  "title": "cpuid-advisory-data: Measurements and Tools for \"CPUID Is Advisory: Hiding a Faulty Hardware RNG Instruction Does Not Disable It\"",
+  "upload_type": "dataset",
+  "description": "<p>Raw measurements, analysis scripts, and probe programs behind the paper <em>CPUID Is Advisory: Hiding a Faulty Hardware RNG Instruction Does Not Disable It</em> (submitted to IFIP SEC 2027). The paper tests whether hiding an x86 instruction's CPUID feature bit stops the instruction from executing, using AMD-SB-7055 (Zen 5 RDSEED returning zero with CF=1) as the case.</p><p>Contents: bare-metal and KVM probe runs on AMD Zen 4, AMD Zen 5, Intel, and an AWS Zen 5 guest; the AMD CPUID override MSR experiments; an RDSEED stress test; a differential scan of CachyOS generic (x86-64-v4) and Zen 4 (znver4) packages; Debian 13, Qt 5, Qt 6, and crates.io analyses; and notes on the vendor and kernel sources checked. Sources that cannot be redistributed are listed with URL and SHA-256 in linked-sources.sha256.</p>",
+  "creators": [
+    {
+      "name": "Wright, Jason L.",
+      "affiliation": "Idaho State University",
+      "orcid": "0000-0002-6443-1681"
+    },
+    {
+      "name": "Baldwin, Thomas L.",
+      "affiliation": "Idaho State University",
+      "orcid": "0009-0007-9273-6291"
+    }
+  ],
+  "license": "BSD-2-Clause",
+  "access_right": "open",
+  "keywords": [
+    "RDSEED",
+    "RDRAND",
+    "CPUID",
+    "AMD-SB-7055",
+    "CVE-2025-62626",
+    "hardware random number generator",
+    "virtualization",
+    "mitigation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21270032",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.20599973",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

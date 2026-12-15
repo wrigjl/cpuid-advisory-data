@@ -1,0 +1,44 @@
+45ebbf2dd5bc0a2389464589d9cf512849bc3f51223230efaff82e56ce2963d7  db/cachyos.db
+04b590f31afe3ff7584eae8b2b2f2e491685d19c340967fd6a6c721eb3a60806  db/extra.db
+5b3ba76080b570d9935e10ace5ef16f43667289b08752b03333a6546f0910020  repo-script/cachyos-repo.tar.xz
+# 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+
+BEGIN { err = 1 }
+  {
+    if ($0 == "[options]") {
+      print;
+      next;
+    } else if ($0 == "[cachyos]" || $0 == "[cachyos-znver4]" || $0 == "[cachyos-core-znver4]" || $0 == "[cachyos-extra-znver4]") {
+      if (set) {
+        rm = 2;
+      }
+      set = 1;
+    } else if ($0 == "Architecture = x86_64" || $0 == "Architecture = x86_64 x86_64_v3" || $0 == "Architecture = x86_64 x86_64_v3 x86_64_v4") {
+      print "Architecture = auto";
+      next;
+    }
+
+    if (rm) {
+      rm--;
+      next;
+    }
+  }
+
+  /^\[[^ \[\]]+\]/ {
+    if (!set) {
+        print "[cachyos-znver4]";
+        print "Include = /etc/pacman.d/cachyos-v4-mirrorlist";
+        print "";
+        print "[cachyos-core-znver4]";
+        print "Include = /etc/pacman.d/cachyos-v4-mirrorlist";
+        print "";
+        print "[cachyos-extra-znver4]";
+        print "Include = /etc/pacman.d/cachyos-v4-mirrorlist";
+        print "";
+        print "[cachyos]";
+        print "Include = /etc/pacman.d/cachyos-mirrorlist";
+        print "";
+        set = 1;
+        err = 0;
+    }
+  }

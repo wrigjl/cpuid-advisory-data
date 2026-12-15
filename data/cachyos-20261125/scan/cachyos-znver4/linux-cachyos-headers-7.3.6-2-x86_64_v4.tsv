@@ -1,0 +1,15 @@
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<sev_verify_cbit>:	rdrand	%rdx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rcx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rcx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rdx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<x86_init_rdrand>:	rdrand	%rsi	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<extract_entropy>:	rdseed	%rcx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<extract_entropy>:	rdrand	%rdx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<kaslr_get_random_long>:	rdrand	%rax	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<cc_random_init>:	rdrand	%rsi	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<random_init_early>:	rdseed	%rcx	64	0
+linux-cachyos-headers-7.3.6-2-x86_64_v4	usr/lib/modules/7.3.6-2-cachyos/build/vmlinux	<random_init_early>:	rdrand	%rdx	64	0

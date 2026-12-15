@@ -1,0 +1,35 @@
+rdseed_stress: 16 cores, 32 cpus, eaters 26.1 GiB total (90% of 29.0 GiB), 24 phases, 1800 s
+21:44:05 A0  rdseed32 mem=off 120s tries=64282624 cf1=4099564 (6.4%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+    memory populated
+21:46:09 B01 rdseed32 mem=on   60s tries=32001024 cf1=2019389 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:47:09 B02 rdseed32 mem=on   60s tries=32004096 cf1=2029412 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:48:09 B03 rdseed32 mem=on   60s tries=32031744 cf1=2027664 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:49:09 B04 rdseed32 mem=on   60s tries=32010240 cf1=2019416 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:50:09 B05 rdseed32 mem=on   60s tries=32029696 cf1=2024480 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:51:09 B06 rdseed32 mem=on   60s tries=32030720 cf1=2021163 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:52:09 B07 rdseed32 mem=on   60s tries=32004096 cf1=2026032 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:53:09 B08 rdseed32 mem=on   60s tries=32011264 cf1=2026199 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:54:09 B09 rdseed32 mem=on   60s tries=32018432 cf1=2023913 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:55:09 B10 rdseed32 mem=on   60s tries=32024576 cf1=2027349 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:56:09 B11 rdseed32 mem=on   60s tries=32039936 cf1=2027187 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:57:09 B12 rdseed32 mem=on   60s tries=32002048 cf1=2021576 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:58:09 B13 rdseed32 mem=on   60s tries=32009216 cf1=2023223 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+21:59:09 B14 rdseed32 mem=on   60s tries=32001024 cf1=2024184 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:00:09 B15 rdseed32 mem=on   60s tries=32012288 cf1=2017966 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:01:09 B16 rdseed32 mem=on   60s tries=32008192 cf1=2028848 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:02:09 B17 rdseed32 mem=on   60s tries=32013312 cf1=2016481 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:03:09 B18 rdseed32 mem=on   60s tries=32021504 cf1=2023688 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:04:09 B19 rdseed32 mem=on   60s tries=32027648 cf1=2022134 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:05:09 B20 rdseed32 mem=on   60s tries=32033792 cf1=2024186 (6.3%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:06:09 C1  rdseed16 mem=on  300s tries=160064512 cf1=10103279 (6.3%) cf1zero=159 (0.0016% of cf1; chance ~154.16)
+22:11:09 C2  rdseed64 mem=on  120s tries=32037888 cf1=51200 (0.2%) cf1zero=0 (0.0000% of cf1; chance ~0.00)
+22:13:09 C3  rdrand32 mem=on   60s tries=51378308096 cf1=51378308096 (100.0%) cf1zero=9 (0.0000% of cf1; chance ~11.96)
+      cpu1 cf1zero=1 of cf1=3280487424
+      cpu2 cf1zero=1 of cf1=3283106816
+      cpu3 cf1zero=2 of cf1=3284925440
+      cpu6 cf1zero=1 of cf1=3288471552
+      cpu7 cf1zero=1 of cf1=3288210432
+      cpu8 cf1zero=1 of cf1=3131969536
+      cpu12 cf1zero=1 of cf1=3139802112
+      cpu14 cf1zero=1 of cf1=3140349952
+rc=0

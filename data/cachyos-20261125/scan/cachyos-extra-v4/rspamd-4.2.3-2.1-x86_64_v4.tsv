@@ -1,0 +1,2 @@
+rspamd-4.2.3-2.1-x86_64_v4	usr/lib/rspamd/librspamd-server.so	<ottery_config_force_implementation>:	rdrand	%eax	32	0
+rspamd-4.2.3-2.1-x86_64_v4	usr/lib/rspamd/librspamd-server.so	<ottery_config_force_implementation>:	rdrand	%eax	32	0

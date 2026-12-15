@@ -1,0 +1,5 @@
+sysdig-0.41.4-3.1-x86_64_v4	usr/share/sysdig/plugins/libcontainer.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+sysdig-0.41.4-3.1-x86_64_v4	usr/share/sysdig/plugins/libcontainer.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+sysdig-0.41.4-3.1-x86_64_v4	usr/share/sysdig/plugins/libcontainer.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%edx	32	0
+sysdig-0.41.4-3.1-x86_64_v4	usr/share/sysdig/plugins/libcontainer.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+sysdig-0.41.4-3.1-x86_64_v4	usr/share/sysdig/plugins/libcontainer.so	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%edx	32	0

@@ -1,0 +1,14 @@
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpunpack	<tgkill@@Base>:	rdrand	%rdx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpunpack	<tgkill@@Base>:	rdrand	%rcx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/fastboot	<tgkill@@Base>:	rdrand	%rdx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/fastboot	<tgkill@@Base>:	rdrand	%rcx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpflash	<tgkill@@Base>:	rdrand	%rdx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpflash	<tgkill@@Base>:	rdrand	%rcx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/adb	<tgkill@@Base>:	rdrand	%rdx	64	1
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/adb	<tgkill@@Base>:	rdrand	%rcx	64	1
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpadd	<tgkill@@Base>:	rdrand	%rdx	64	1
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpadd	<tgkill@@Base>:	rdrand	%rcx	64	1
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpdump	<tgkill@@Base>:	rdrand	%rdx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpdump	<tgkill@@Base>:	rdrand	%rcx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpmake	<tgkill@@Base>:	rdrand	%rdx	64	0
+android-tools-37.0.0.p1-1.1-x86_64_v4	usr/bin/lpmake	<tgkill@@Base>:	rdrand	%rcx	64	0

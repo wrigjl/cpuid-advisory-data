@@ -1,0 +1,5 @@
+lto-dump-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/lto-dump	<_ZNSt6locale6globalERKS_@@Base>:	rdrand	%eax	32	0
+lto-dump-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/lto-dump	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+lto-dump-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/lto-dump	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+lto-dump-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/lto-dump	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+lto-dump-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/lto-dump	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0

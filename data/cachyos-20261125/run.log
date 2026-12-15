@@ -1,0 +1,31 @@
+=== 2026-11-25T20:24:07-07:00 fetch znver4
+7842 packages in ~/cachyos-scan/snap-20261125/manifest-cachyos-znver4.tsv
+fetched 7842 listed packages
+=== 2026-11-25T20:50:39-07:00 scan znver4
+scanned cachyos-znver4: 229 pkgs, 822 instances
+scanned cachyos-core-znver4: 181 pkgs, 16 instances
+rm: cannot remove '~/cachyos-scan/snap-20261125/work/cscan.R9ymkZ/etc/bluetooth/mesh-main.conf': Permission denied
+rm: cannot remove '~/cachyos-scan/snap-20261125/work/cscan.fb3Jf4/etc/bluetooth/input.conf': Permission denied
+rm: cannot remove '~/cachyos-scan/snap-20261125/work/cscan.fb3Jf4/etc/bluetooth/network.conf': Permission denied
+rm: cannot remove '~/cachyos-scan/snap-20261125/work/cscan.fb3Jf4/etc/bluetooth/main.conf': Permission denied
+scanned cachyos-extra-znver4: 7432 pkgs, 2484 instances
+=== 2026-11-25T21:11:58-07:00 v4 manifest
+7832 packages in ~/cachyos-scan/snap-20261125/manifest-cachyos-v4.tsv
+=== 2026-11-25T21:12:05-07:00 fetch v4 twins
+# no v4 twin: linux-cachyos-deckify-dbg
+# no v4 twin: qsv
+# no v4 twin: xh
+215 znver4 packages with hits, 3 without a v4 twin
+fetched 212 listed packages
+=== 2026-11-25T21:13:56-07:00 scan v4 twins
+scanned cachyos-v4: 31 pkgs, 785 instances
+scanned cachyos-core-v4: 3 pkgs, 16 instances
+scanned cachyos-extra-v4: 178 pkgs, 2405 instances
+=== 2026-11-25T21:20:09-07:00 diff
+=== 2026-11-25T21:20:10-07:00 summary
+      8 changed
+      2 gate-lost
+    578 same
+      7 znver4-only
+rdseed16/32 ungated in znver4: 595 ELFs
+=== 2026-11-25T21:20:10-07:00 DONE

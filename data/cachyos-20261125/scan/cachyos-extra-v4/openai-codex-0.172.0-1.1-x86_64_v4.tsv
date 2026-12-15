@@ -1,0 +1,3 @@
+openai-codex-0.172.0-1.1-x86_64_v4	usr/lib/openai-codex/bin/codex-responses-api-proxy	<.text>:	rdrand	%rcx	64	1
+openai-codex-0.172.0-1.1-x86_64_v4	usr/lib/openai-codex/bin/codex-code-mode-host	<.text>:	rdrand	%rcx	64	1
+openai-codex-0.172.0-1.1-x86_64_v4	usr/lib/openai-codex/bin/codex	<.text>:	rdrand	%rcx	64	1

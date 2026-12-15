@@ -1,0 +1,3 @@
+zellij-0.46.1-1.1-x86_64_v4	usr/bin/zellij	<.text>:	rdrand	%rcx	64	1
+zellij-0.46.1-1.1-x86_64_v4	usr/bin/zellij	<.text>:	rdrand	%r10	64	1
+zellij-0.46.1-1.1-x86_64_v4	usr/bin/zellij	<.text>:	rdseed	%r10	64	1

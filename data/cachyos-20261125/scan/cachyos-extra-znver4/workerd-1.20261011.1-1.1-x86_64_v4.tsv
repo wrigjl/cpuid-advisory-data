@@ -1,0 +1,2 @@
+workerd-1.20261011.1-1.1-x86_64_v4	usr/bin/workerd	<_ZNSt3__16__sortIRNS_6__lessIccEEPcEEvT0_S5_T_@@Base-0x6ebf50>:	rdrand	%rdx	64	1
+workerd-1.20261011.1-1.1-x86_64_v4	usr/bin/workerd	<_ZNSt3__16__sortIRNS_6__lessIccEEPcEEvT0_S5_T_@@Base-0x6ebf50>:	rdrand	%rcx	64	1

@@ -1,0 +1,12 @@
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libcef.so	<cef_execute_process@@Base-0x466260>:	rdrand	%rdx	64	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libcef.so	<cef_execute_process@@Base-0x466260>:	rdrand	%rcx	64	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libshared_mem_helper.so	<Java_com_jetbrains_cef_remote_PlatformUtils_getIOSurfaceRef@@Base>:	rdrand	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libshared_mem_helper.so	<Java_com_jetbrains_cef_remote_PlatformUtils_getIOSurfaceRef@@Base>:	rdseed	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libshared_mem_helper.so	<Java_com_jetbrains_cef_remote_PlatformUtils_getIOSurfaceRef@@Base>:	rdseed	%edx	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libshared_mem_helper.so	<Java_com_jetbrains_cef_remote_PlatformUtils_getIOSurfaceRef@@Base>:	rdseed	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/libshared_mem_helper.so	<Java_com_jetbrains_cef_remote_PlatformUtils_getIOSurfaceRef@@Base>:	rdseed	%edx	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/cef_server	<.text>:	rdrand	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/cef_server	<.text>:	rdseed	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/cef_server	<.text>:	rdseed	%edx	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/cef_server	<.text>:	rdseed	%eax	32	1
+pycharm-community-edition-2026.3-1.1-x86_64_v4	usr/share/pycharm/plugins/jcef-plugin/jcef/cef_server	<.text>:	rdseed	%edx	32	1

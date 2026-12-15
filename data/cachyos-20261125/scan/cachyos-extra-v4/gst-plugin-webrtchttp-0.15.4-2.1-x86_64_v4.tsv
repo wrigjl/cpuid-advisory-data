@@ -1,0 +1,1 @@
+gst-plugin-webrtchttp-0.15.4-2.1-x86_64_v4	usr/lib/gstreamer-1.0/libgstwebrtchttp.so	<gst_plugin_webrtchttp_register@@Base>:	rdrand	%rcx	64	1

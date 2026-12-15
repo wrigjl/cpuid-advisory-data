@@ -1,0 +1,5 @@
+libretro-beetle-psx-hw-20261024.114641.gea14d6a877f8-1.1-x86_64_v4	usr/lib/libretro/mednafen_psx_hw_libretro.so	<retro_sleep_until_us@@Base>:	rdrand	%eax	32	1
+libretro-beetle-psx-hw-20261024.114641.gea14d6a877f8-1.1-x86_64_v4	usr/lib/libretro/mednafen_psx_hw_libretro.so	<retro_sleep_until_us@@Base>:	rdseed	%eax	32	1
+libretro-beetle-psx-hw-20261024.114641.gea14d6a877f8-1.1-x86_64_v4	usr/lib/libretro/mednafen_psx_hw_libretro.so	<retro_sleep_until_us@@Base>:	rdseed	%eax	32	1
+libretro-beetle-psx-hw-20261024.114641.gea14d6a877f8-1.1-x86_64_v4	usr/lib/libretro/mednafen_psx_hw_libretro.so	<retro_sleep_until_us@@Base>:	rdseed	%eax	32	1
+libretro-beetle-psx-hw-20261024.114641.gea14d6a877f8-1.1-x86_64_v4	usr/lib/libretro/mednafen_psx_hw_libretro.so	<retro_sleep_until_us@@Base>:	rdseed	%eax	32	1

@@ -1,0 +1,4 @@
+shadowsocks-rust-1.25.0-1.1-x86_64_v4	usr/bin/ssservice	<LZ4_freeStreamHC@@Base-0xb1d8d0>:	rdrand	%rcx	64	1
+shadowsocks-rust-1.25.0-1.1-x86_64_v4	usr/bin/ssmanager	<LZ4_freeStreamHC@@Base-0x8ee350>:	rdrand	%rcx	64	1
+shadowsocks-rust-1.25.0-1.1-x86_64_v4	usr/bin/ssserver	<LZ4_freeStreamHC@@Base-0x8d0e10>:	rdrand	%rcx	64	1
+shadowsocks-rust-1.25.0-1.1-x86_64_v4	usr/bin/sslocal	<LZ4_freeStreamHC@@Base-0xa199d0>:	rdrand	%rcx	64	1

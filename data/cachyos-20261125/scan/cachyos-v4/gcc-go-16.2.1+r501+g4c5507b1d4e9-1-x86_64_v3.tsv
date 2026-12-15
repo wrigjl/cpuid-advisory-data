@@ -1,0 +1,15 @@
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/gcc/x86_64-pc-linux-gnu/16/go1	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/gcc/x86_64-pc-linux-gnu/16/go1	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/gcc/x86_64-pc-linux-gnu/16/go1	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/gcc/x86_64-pc-linux-gnu/16/go1	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/lib/gcc/x86_64-pc-linux-gnu/16/go1	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/x86_64-pc-linux-gnu-gccgo	<_obstack_newchunk@@Base>:	rdrand	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/x86_64-pc-linux-gnu-gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/x86_64-pc-linux-gnu-gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/x86_64-pc-linux-gnu-gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/x86_64-pc-linux-gnu-gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/gccgo	<_obstack_newchunk@@Base>:	rdrand	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1
+gcc-go-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v3	usr/bin/gccgo	<_obstack_newchunk@@Base>:	rdseed	%eax	32	1

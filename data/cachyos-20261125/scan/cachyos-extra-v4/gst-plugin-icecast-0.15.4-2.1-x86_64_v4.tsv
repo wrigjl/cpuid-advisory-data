@@ -1,0 +1,1 @@
+gst-plugin-icecast-0.15.4-2.1-x86_64_v4	usr/lib/gstreamer-1.0/libgsticecast.so	<gst_plugin_icecast_register@@Base>:	rdrand	%rcx	64	1

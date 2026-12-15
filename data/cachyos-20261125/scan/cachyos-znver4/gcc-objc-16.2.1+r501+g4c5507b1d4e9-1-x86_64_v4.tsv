@@ -1,0 +1,10 @@
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1objplus	<_ZNSt6locale6globalERKS_@@Base>:	rdrand	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1objplus	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1objplus	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1objplus	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1objplus	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1obj	<_ZNSt6locale6globalERKS_@@Base>:	rdrand	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1obj	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1obj	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1obj	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0
+gcc-objc-16.2.1+r501+g4c5507b1d4e9-1-x86_64_v4	usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1obj	<_ZNSt6locale6globalERKS_@@Base>:	rdseed	%eax	32	0

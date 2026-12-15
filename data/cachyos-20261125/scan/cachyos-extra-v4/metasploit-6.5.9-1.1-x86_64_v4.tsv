@@ -1,0 +1,2 @@
+metasploit-6.5.9-1.1-x86_64_v4	opt/metasploit/vendor/bundle/ruby/3.4.0/gems/pg-1.7.0-x86_64-linux/ports/x86_64-linux/lib/libpq-ruby-pg.so.1	<OPENSSL_ia32_rdrand_bytes>:	rdrand	%r10	64	0
+metasploit-6.5.9-1.1-x86_64_v4	opt/metasploit/vendor/bundle/ruby/3.4.0/gems/pg-1.7.0-x86_64-linux/ports/x86_64-linux/lib/libpq-ruby-pg.so.1	<OPENSSL_ia32_rdseed_bytes>:	rdseed	%r10	64	0

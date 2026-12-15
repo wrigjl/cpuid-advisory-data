@@ -1,0 +1,1 @@
+gst-plugin-spotify-0.15.4-2.1-x86_64_v4	usr/lib/gstreamer-1.0/libgstspotify.so	<gst_plugin_spotify_register@@Base>:	rdrand	%rcx	64	1

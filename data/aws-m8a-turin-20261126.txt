@@ -1,0 +1,53 @@
+# AWS EC2 m8a.medium, Debian 13 official AMI, 2026-11-27T02:38:10Z
+## instance
+instance-type: m8a.medium
+placement/region: us-west-2
+placement/availability-zone: us-west-2d
+ami-id: ami-0aa2e8130d850ba1d
+## kernel
+Linux ip-172-31-51-3 6.12.74+deb13+1-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.74-2 (2026-03-08) x86_64 GNU/Linux
+13.4
+## cpu
+model name	: AMD EPYC 9R45
+cpu family	: 26
+model		: 2
+stepping	: 1
+microcode	: 0xb002176
+Thread(s) per core:                      1
+Core(s) per socket:                      1
+Socket(s):                               1
+kernel flags: rdrand hypervisor rdseed 
+## dmesg
+[    0.000000] DMI: Amazon EC2 m8a.medium/, BIOS 1.0 10/16/2017
+[    0.000000] Hypervisor detected: KVM
+[  252.134064] msr: Write to unrecognized MSR 0xc0011002 by wrmsr (pid: 1183).
+## raw CPUID (cpuid 20250316-1)
+CPU:
+   0x00000001 0x00: eax=0x00b00f21 ebx=0x00010800 ecx=0xfefa320b edx=0x078bfbff
+CPU:
+   0x00000007 0x00: eax=0x00000001 ebx=0xf1bf07ab ecx=0x18405f5a edx=0x9c000110
+## MSR 0xc0011002 (msr-tools)
+rdmsr: CPU 0 cannot read MSR 0xc0011002
+## probe sha256
+097ce5224747d2e73d1d5a8b1a2bcb152198d835bf4c0547fc06617c5dc32025  cpuid_free_probe
+7660b2869729f3ed6a7d03421305f4088c30af63d2c5230fd8a9338049239371  rdseed_stress
+## cpuid_free_probe
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:4  sample=0xaaaaaaaaaaaad2ce
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000005bfd2a24
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x0dc1e81cc057b3c9
+  rdseed16  CPUID=1  EXECUTES  CF=1:7100 CF=0:192900  CF1-but-zero:0  sample=0xaaaaaaaaaaaafccd
+  rdseed32  CPUID=1  EXECUTES  CF=1:6984 CF=0:193016  CF1-but-zero:0  sample=0x00000000373fa728
+  rdseed64  CPUID=1  EXECUTES  CF=1:7968 CF=0:192032  CF1-but-zero:0  sample=0x01539f85bc89882a
+## rdseed_stress 0.5 a,rdseed32,120,mem b,rdseed16,120,mem
+no SMT sibling for cpu0
+
+## notes (added on the Mac)
+- Binaries: static builds on kiriko (gcc, Debian 13) of ../arm/x86-tests
+  cpuid_free_probe.c and rdseed_stress.c at ../arm 9fad465.
+- Also tried `wrmsr 0xc0011002 0` (an unmasked write of the whole
+  register, not a bit-18 clear): refused ("cannot set MSR"); the guest
+  kernel logged "Write to unrecognized MSR 0xc0011002". Reads fail too.
+- The stress test needs an SMT sibling; m8a gives 1 thread per core, so
+  it did not run. Microcode is already past the fix (see RESULTS).

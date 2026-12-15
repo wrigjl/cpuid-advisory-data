@@ -1,0 +1,120 @@
+# Fig. 1 disassembly evidence, kiriko, 2026-12-15T03:00:41Z
+# Packages: ~/cachyos-scan/snap-20261125/pkgs/cachyos-extra-{v4,znver4}/qt5-base-5.15.19+kde+r97-1.1-x86_64_v4.pkg.tar.zst
+GNU objdump (GNU Binutils for Debian) 2.44
+# Command: objdump -d -M suffix --no-show-raw-insn <lib> --start-address=... --stop-address=...
+
+## v4
+8ecab493ba163e8aef25b315783dde51623b6a7637e3ed59b12d1f26c98cdca3  v4/usr/lib/libQt5Core.so.5.15.19
+000000000013f510 T _Z10qRandomCpuPvx@@Qt_5
+
+## znver4
+1d238a231b0931b8782dc2c5edcc6891f16ebe5ac61b645146772b55f583d208  znver4/usr/lib/libQt5Core.so.5.15.19
+000000000013c6b0 T _Z10qRandomCpuPvx@@Qt_5
+
+## v4 qRandomCpu (feature test and call)
+000000000013f510 <_Z10qRandomCpuPvx@@Qt_5>:
+  13f510:	endbr64
+  13f514:	subq   $0x18,%rsp
+  13f518:	movq   0x452f39(%rip),%rax        # 592458 <qt_cpu_features@@Qt_5-0x72b8>
+  13f51f:	movq   %rdi,%r9
+  13f522:	movq   (%rax),%rdx
+  13f525:	testq  %rdx,%rdx
+  13f528:	je     13f5c5 <_Z10qRandomCpuPvx@@Qt_5+0xb5>
+  13f52e:	leaq   (%r9,%rsi,4),%r8
+  13f532:	movq   %r9,%rax
+  13f535:	testl  $0x100000,%edx
+  13f53b:	jne    13f5a8 <_Z10qRandomCpuPvx@@Qt_5+0x98>
+  13f53d:	leaq   0x8(%rax),%rcx
+  13f541:	movl   $0xa,%esi
+  13f546:	cmpq   %rcx,%r8
+  13f549:	jb     13f57c <_Z10qRandomCpuPvx@@Qt_5+0x6c>
+  13f54b:	movl   $0x1,%edi
+  13f550:	jmp    13f562 <_Z10qRandomCpuPvx@@Qt_5+0x52>
+  13f552:	nopw   0x0(%rax,%rax,1)
+  13f558:	subl   $0x1,%esi
+  13f55b:	je     13f597 <_Z10qRandomCpuPvx@@Qt_5+0x87>
+  13f55d:	cmpq   %rcx,%r8
+  13f560:	jb     13f57c <_Z10qRandomCpuPvx@@Qt_5+0x6c>
+  13f562:	rdrand %rdx
+  13f566:	movq   %rdx,(%rax)
+  13f569:	cmovbl %edi,%edx
+  13f56c:	testl  %edx,%edx
+  13f56e:	je     13f558 <_Z10qRandomCpuPvx@@Qt_5+0x48>
+  13f570:	movq   %rcx,%rax
+  13f573:	addq   $0x8,%rcx
+  13f577:	cmpq   %rcx,%r8
+  13f57a:	jae    13f562 <_Z10qRandomCpuPvx@@Qt_5+0x52>
+  13f57c:	cmpq   %rax,%r8
+  13f57f:	je     13f597 <_Z10qRandomCpuPvx@@Qt_5+0x87>
+  13f581:	rdrand %edx
+  13f584:	movl   $0x1,%ecx
+  13f589:	movl   %edx,(%rax)
+  13f58b:	cmovbl %ecx,%edx
+  13f58e:	testl  %edx,%edx
+  13f590:	jne    13f5b5 <_Z10qRandomCpuPvx@@Qt_5+0xa5>
+  13f592:	subl   $0x1,%esi
+  13f595:	jne    13f581 <_Z10qRandomCpuPvx@@Qt_5+0x71>
+  13f597:	subq   %r9,%rax
+  13f59a:	addq   $0x18,%rsp
+  13f59e:	sarq   $0x2,%rax
+  13f5a2:	retq
+  13f5a3:	nopl   0x0(%rax,%rax,1)
+  13f5a8:	movq   %r8,%rsi
+  13f5ab:	movq   %r9,%rdi
+  13f5ae:	callq  138480 <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x100>
+  13f5b3:	jmp    13f53d <_Z10qRandomCpuPvx@@Qt_5+0x2d>
+  13f5b5:	addq   $0x4,%rax
+  13f5b9:	addq   $0x18,%rsp
+  13f5bd:	subq   %r9,%rax
+  13f5c0:	sarq   $0x2,%rax
+  13f5c4:	retq
+
+## v4 RDSEED helper at 0x138480
+0000000000138480 <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x100>:
+  138480:	jmp    1384a9 <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x129>
+  138482:	nopl   0x0(%rax,%rax,1)
+  13848a:	data16 cs nopw 0x0(%rax,%rax,1)
+  138495:	data16 cs nopw 0x0(%rax,%rax,1)
+  1384a0:	rdseed %rdx
+  1384a4:	movq   %rdx,(%rax)
+  1384a7:	jae    1384cf <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x14f>
+  1384a9:	movq   %rdi,%rax
+  1384ac:	leaq   0x8(%rdi),%rdi
+  1384b0:	cmpq   %rdi,%rsi
+  1384b3:	jae    1384a0 <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x120>
+  1384b5:	cmpq   %rsi,%rax
+  1384b8:	je     1384cf <_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5+0x14f>
+  1384ba:	rdseed %edx
+  1384bd:	setb   %cl
+  1384c0:	movl   %edx,(%rax)
+  1384c2:	leaq   0x4(%rax),%rdx
+  1384c6:	movzbl %cl,%ecx
+  1384c9:	testl  %ecx,%ecx
+  1384cb:	cmovneq %rdx,%rax
+  1384cf:	retq
+
+## znver4 qRandomCpu (inlined RDSEED)
+000000000013c6b0 <_Z10qRandomCpuPvx@@Qt_5>:
+  13c6b0:	endbr64
+  13c6b4:	movq   %rdi,%r9
+  13c6b7:	leaq   (%rdi,%rsi,4),%rsi
+  13c6bb:	movq   %rdi,%rdx
+  13c6be:	jmp    13c6c9 <_Z10qRandomCpuPvx@@Qt_5+0x19>
+  13c6c0:	rdseed %rcx
+  13c6c4:	movq   %rcx,(%rax)
+  13c6c7:	jae    13c6ee <_Z10qRandomCpuPvx@@Qt_5+0x3e>
+  13c6c9:	movq   %rdx,%rax
+  13c6cc:	addq   $0x8,%rdx
+  13c6d0:	cmpq   %rdx,%rsi
+  13c6d3:	jae    13c6c0 <_Z10qRandomCpuPvx@@Qt_5+0x10>
+  13c6d5:	cmpq   %rax,%rsi
+  13c6d8:	je     13c742 <_Z10qRandomCpuPvx@@Qt_5+0x92>
+  13c6da:	rdseed %edx
+  13c6dd:	movl   %edx,(%rax)
+  13c6df:	jae    13c756 <_Z10qRandomCpuPvx@@Qt_5+0xa6>
+  13c6e1:	leaq   0xc(%rax),%rdx
+  13c6e5:	addq   $0x4,%rax
+  13c6e9:	cmpq   %rdx,%rsi
+  13c6ec:	jb     13c75d <_Z10qRandomCpuPvx@@Qt_5+0xad>
+  13c6ee:	.byte 0xbf
+  13c6ef:	.byte 0xa

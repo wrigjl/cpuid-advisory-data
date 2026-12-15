@@ -1,0 +1,6 @@
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_ZNK19QUnhandledException5raiseEv@@Qt_5>:	rdrand	%rdx	64	0
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_ZNK19QUnhandledException5raiseEv@@Qt_5>:	rdrand	%edx	32	0
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5>:	rdseed	%rdx	64	0
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_ZN18QCryptographicHash4hashERK10QByteArrayNS_9AlgorithmE@@Qt_5>:	rdseed	%edx	32	0
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_Z10qRandomCpuPvx@@Qt_5>:	rdrand	%rdx	64	0
+qt5-base-5.15.19+kde+r97-1.1-x86_64_v4	usr/lib/libQt5Core.so.5.15.19	<_Z10qRandomCpuPvx@@Qt_5>:	rdrand	%edx	32	0

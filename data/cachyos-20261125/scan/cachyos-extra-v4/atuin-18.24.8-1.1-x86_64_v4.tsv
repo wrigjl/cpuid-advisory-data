@@ -1,0 +1,2 @@
+atuin-18.24.8-1.1-x86_64_v4	usr/bin/atuin	<_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_@@Base>:	rdrand	%r10	64	1
+atuin-18.24.8-1.1-x86_64_v4	usr/bin/atuin	<_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_assignERKS4_@@Base>:	rdseed	%r10	64	1

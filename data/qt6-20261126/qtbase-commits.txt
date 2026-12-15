@@ -1,0 +1,47 @@
+== 5a685653b8903dbfd722b0c299651b65e3632ac5
+Author: Thiago Macieira <redacted>
+AuthorDate: Fri Nov 7 16:00:49 2025 -0800
+CommitDate: Wed Nov 12 17:28:10 2025 -0800
+
+QRandomGenerator: remove direct use of HW instructions
+
+The HWRNG instructions are not necessarily faster than what we can get
+from the OS. Moreover, the OS is able to collect entropy from sources
+other than the CPU itself. More importantly, this removes the need for
+Qt to deal with broken HWRNG, passing the buck to the OS (which may
+disable the CPUID bit, causing the application to fail to load).
+
+[ChangeLog][QtCore][QRandomGenerator] This class no longer directly uses
+a hardware random number generator on x86 systems, even if one is
+available. Instead, it will always use a generator provided by the OS
+(so performance will be OS-specific), though there should be no
+meaningful difference in the quality of the samples generated.
+
+Task-number: QTBUG-69423
+Task-number: QTBUG-129193
+Pick-to: 6.10 6.8 6.5
+Change-Id: I5121c5a34d684983fa1dfffdbabd22de51966650
+Reviewed-by: Jason A. Donenfeld <Jason@zx2c4.com>
+Reviewed-by: Allan Sandfeld Jensen <allan.jensen@qt.io>
+
+== 1a6ec63b9b6397af028723ee7c9c215886281987
+Author: Thiago Macieira <redacted>
+AuthorDate: Fri Nov 7 16:04:39 2025 -0800
+CommitDate: Tue Nov 18 13:19:17 2025 -0800
+
+qsimd/x86: Remove detection of RDRND and RDSEED
+
+The previous commit removed their use from QRandomGenerator, which was
+the only user. This removes their detection too, which means QtCore will
+not refuse to load when compiled with an -march= flag that specifies the
+feature should be present, but is missing at runtime.
+
+See https://lore.kernel.org/all/9a27f2e6-4f62-45a6-a527-c09983b8dce4@cachyos.org/
+
+Task-number: QTBUG-69423
+Task-number: QTBUG-129193
+Pick-to: 6.10 6.8 6.5
+Change-Id: Ib67da873cc42acfedaeefffd56db0414bb7ea6b0
+Reviewed-by: Jason A. Donenfeld <Jason@zx2c4.com>
+Reviewed-by: Volker Hilsheimer <volker.hilsheimer@qt.io>
+

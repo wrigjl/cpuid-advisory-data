@@ -1,0 +1,7 @@
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<crc32_combine_op@@Base>:	rdrand	%rdx	64	1
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<crc32_combine_op@@Base>:	rdrand	%rcx	64	1
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+p2pool-4.18.1-1.1-x86_64_v4	usr/bin/p2pool	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

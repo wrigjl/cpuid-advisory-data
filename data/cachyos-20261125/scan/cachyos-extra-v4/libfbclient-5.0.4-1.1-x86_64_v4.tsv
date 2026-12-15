@@ -1,0 +1,5 @@
+libfbclient-5.0.4-1.1-x86_64_v4	usr/lib/libfbclient.so.5.0.4	<isc_dsql_execute_immediate_m@@Base>:	rdrand	%eax	32	1
+libfbclient-5.0.4-1.1-x86_64_v4	usr/lib/libfbclient.so.5.0.4	<isc_dsql_execute_immediate_m@@Base>:	rdseed	%eax	32	1
+libfbclient-5.0.4-1.1-x86_64_v4	usr/lib/libfbclient.so.5.0.4	<isc_dsql_execute_immediate_m@@Base>:	rdseed	%eax	32	1
+libfbclient-5.0.4-1.1-x86_64_v4	usr/lib/libfbclient.so.5.0.4	<isc_dsql_execute_immediate_m@@Base>:	rdseed	%eax	32	1
+libfbclient-5.0.4-1.1-x86_64_v4	usr/lib/libfbclient.so.5.0.4	<isc_dsql_execute_immediate_m@@Base>:	rdseed	%eax	32	1

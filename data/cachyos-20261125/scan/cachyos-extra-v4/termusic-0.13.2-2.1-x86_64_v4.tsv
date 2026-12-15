@@ -1,0 +1,2 @@
+termusic-0.13.2-2.1-x86_64_v4	usr/bin/termusic-server	<.text>:	rdrand	%rcx	64	1
+termusic-0.13.2-2.1-x86_64_v4	usr/bin/termusic	<.text>:	rdrand	%rcx	64	1

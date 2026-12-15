@@ -1,0 +1,25 @@
+commit 5839714d986f28412c9f9ed4801d1bf9378f7b51
+Author: Dmitry Kazakov
+Date: Thu Sep 5 10:23:08 2019 +0300
+
+Fix QRandomGenerator initialization on AMD CPUs
+
+Some AMD CPUs (e.g. AMD A4-6250J and AMD Ryzen 3000-series) have a
+failing random generation instruction, which always returns
+0xffffffff, even when generation was "successful".
+
+This code checks if hardware random generator generates four consecutive
+equal numbers. If it does, then we probably have a failing one and
+should disable it completely.
+
+Change-Id: I38c87920ca2e8cce4143afbff5e453ce3845d11a
+Fixes: QTBUG-69423
+Reviewed-by: Edward Welbourne <edward.welbourne@qt.io>
+
+
+ src/corelib/global/qrandom.cpp                     | 45 +-------------
+ src/corelib/global/qrandom_p.h                     |  8 ---
+ src/corelib/tools/qsimd.cpp                        | 68 ++++++++++++++++++++++
+ src/corelib/tools/qsimd_p.h                        | 18 ++++++
+ .../qrandomgenerator/tst_qrandomgenerator.cpp      |  6 +-
+ 5 files changed, 91 insertions(+), 54 deletions(-)

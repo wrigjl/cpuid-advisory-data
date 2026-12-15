@@ -1,0 +1,40 @@
+# ilari MSR 0xC0011002 / raw CPUID test, 2026-10-15
+# Transcribed verbatim from session tool output; the run's own log was
+# not saved on ilari.  Tool: an inline predecessor of
+# ../arm/x86-tests/rdseed_mask_toggle.c ("msr18"), same logic.
+# Duplicate per-CPU lines collapsed with `sort | uniq -c`; 32 = all CPUs.
+# Microcode 0xb404024, kernel 6.12.86+deb13-amd64.
+
+== baseline
+     32 before=00000001f1bb97ab after=00000001f1bb97ab cpuid7.ebx=f1bb97ab rdseed=0
+== probe, bit hidden
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:1  sample=0xaaaaaaaaaaaa7920
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000f57f4947
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x85e5c8771809a522
+  rdseed16  CPUID=0  EXECUTES  CF=1:54760 CF=0:145240  CF1-but-zero:1  sample=0xaaaaaaaaaaaa1e1c
+  rdseed32  CPUID=0  EXECUTES  CF=1:54097 CF=0:145903  CF1-but-zero:0  sample=0x0000000052a10542
+  rdseed64  CPUID=0  EXECUTES  CF=1:41321 CF=0:158679  CF1-but-zero:0  sample=0x9f181345ba4d5585
+== set bit 18
+     32 before=00000001f1bb97ab after=00000001f1bf97ab cpuid7.ebx=f1bf97ab rdseed=1
+cpuinfo rdseed lines: 0
+== probe, bit visible
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:6  sample=0xaaaaaaaaaaaaad6a
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x000000007e833351
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0xca31238218e7de86
+  rdseed16  CPUID=1  EXECUTES  CF=1:53987 CF=0:146013  CF1-but-zero:1  sample=0xaaaaaaaaaaaa78a4
+  rdseed32  CPUID=1  EXECUTES  CF=1:54739 CF=0:145261  CF1-but-zero:0  sample=0x00000000ec9fd818
+  rdseed64  CPUID=1  EXECUTES  CF=1:41270 CF=0:158730  CF1-but-zero:0  sample=0x6e9cf9fc596ccec0
+== restore (clear bit 18)
+     32 before=00000001f1bf97ab after=00000001f1bb97ab cpuid7.ebx=f1bb97ab rdseed=0
+== final check
+     32 before=00000001f1bb97ab after=00000001f1bb97ab cpuid7.ebx=f1bb97ab rdseed=0
+dmesg tail:
+[1724611.465356] msr: Write to unrecognized MSR 0xc0011002 by msr18 (pid: 25349).
+[1724611.465362] msr: See https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/about for details.
+
+# Earlier read-only re-check (same day, uptime 19 d), all CPUs:
+     32 cpuid7.eax=00000001 ebx=f1bb97ab bit18=0 msr=00000001f1bb97ab

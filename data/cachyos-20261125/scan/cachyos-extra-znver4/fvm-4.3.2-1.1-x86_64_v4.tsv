@@ -1,0 +1,2 @@
+fvm-4.3.2-1.1-x86_64_v4	usr/bin/fvm	<Dart_UnloadMachODylib@@Base>:	rdrand	%rdx	64	1
+fvm-4.3.2-1.1-x86_64_v4	usr/bin/fvm	<Dart_UnloadMachODylib@@Base>:	rdrand	%rcx	64	1

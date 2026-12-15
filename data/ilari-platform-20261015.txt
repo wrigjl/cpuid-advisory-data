@@ -1,0 +1,34 @@
+# ilari platform snapshot, 2026-10-15T22:35:59-06:00
+sys_vendor     Micro Computer (HK) Tech Limited
+product_name   MS-A2
+board_vendor   Shenzhen Meigao Electronic Equipment Co.,Ltd
+board_name     F1WSA
+bios_vendor    American Megatrends International, LLC.
+bios_version   1.02
+bios_date      06/16/2025
+bios_release   5.36
+## AGESA (SMBIOS)
+AGESA!V9 FireRangePI 1.0.0.0
+## cpu
+model name	: AMD Ryzen 9 9955HX 16-Core Processor
+cpu family	: 26
+model		: 68
+stepping	: 0
+microcode	: 0xb404024
+rdseed in /proc/cpuinfo flags: 0
+## kernel
+Linux ilari 6.12.86+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.86-1 (2026-05-08) x86_64 GNU/Linux
+## dmesg
+[    0.061149] RDSEED32 is broken. Disabling the corresponding CPUID bit.
+[    0.786689] microcode: Current revision: 0x0b404024
+## packages
+hi  amd64-microcode 3.20250311.1 amd64        Platform firmware and microcode for AMD CPUs and SoCs
+held: amd64-microcode
+total 160
+drwxr-xr-x  2 root root   4096 Apr 21 12:54 .
+drwxr-xr-x 16 root root   4096 Apr 21 12:54 ..
+-rw-r--r--  1 root root  12684 Apr 15  2022 microcode_amd.bin
+-rw-r--r--  1 root root   7876 Apr 15  2022 microcode_amd_fam15h.bin
+-rw-r--r--  1 root root   3510 Apr 15  2022 microcode_amd_fam16h.bin
+-rw-r--r--  1 root root  22596 Mar 23  2025 microcode_amd_fam17h.bin
+-rw-r--r--  1 root root 100684 Mar 23  2025 microcode_amd_fam19h.bin

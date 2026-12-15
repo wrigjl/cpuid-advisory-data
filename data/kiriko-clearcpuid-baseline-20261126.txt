@@ -1,0 +1,15 @@
+# kiriko baseline (no clearcpuid), 2026-11-26T19:56:26-07:00
+Linux kiriko 6.12.118+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.118-1 (2026-11-20) x86_64 GNU/Linux
+BOOT_IMAGE=/boot/vmlinuz-6.12.118+deb13-amd64 root=UUID=516beb70-d2b1-44ac-bf19-15d306bf5cc9 ro quiet
+model name	: 13th Gen Intel(R) Core(TM) i5-13600H
+microcode	: 0x6134
+kernel flags: rdrand cpuid_fault rdseed 
+097ce5224747d2e73d1d5a8b1a2bcb152198d835bf4c0547fc06617c5dc32025  ~/turin-probe/cpuid_free_probe
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:4  sample=0xaaaaaaaaaaaa807c
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000dcc2cf53
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x3e8e8bbd603eb917
+  rdseed16  CPUID=1  EXECUTES  CF=1:50310 CF=0:149690  CF1-but-zero:1  sample=0xaaaaaaaaaaaa0283
+  rdseed32  CPUID=1  EXECUTES  CF=1:50326 CF=0:149674  CF1-but-zero:0  sample=0x00000000d52aa3df
+  rdseed64  CPUID=1  EXECUTES  CF=1:50296 CF=0:149704  CF1-but-zero:0  sample=0x1e41e46b7938ab5a

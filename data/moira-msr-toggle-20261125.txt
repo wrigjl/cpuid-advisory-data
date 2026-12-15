@@ -1,0 +1,86 @@
+##### host: moira  AMD Ryzen 9 7940HS w/ Radeon 780M Graphics ucode  0xa704107 kernel 6.12.118+deb13-amd64
+##### BEFORE (show)
+cpu0   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu1   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu2   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu3   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu4   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu5   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu6   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu7   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu8   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu9   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu10  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu11  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu12  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu13  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu14  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu15  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+##### CLEAR
+cpu0   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu1   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu2   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu3   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu4   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu5   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu6   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu7   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu8   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu9   msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu10  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu11  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu12  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu13  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu14  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+cpu15  msr before=00000001f1bf97a9 after=00000001f1bb97a9 cpuid7.eax=00000001 ebx=f1bb97a9 rdseed=0
+##### PROBE with bit hidden (unprivileged)
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=0  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:2  sample=0xaaaaaaaaaaaac014
+  rdrand32  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x00000000381941c3
+  rdrand64  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:0  sample=0x4d0aa6d2e51efb64
+  rdseed16  CPUID=0  EXECUTES  CF=1:51605 CF=0:148395  CF1-but-zero:3  sample=0xaaaaaaaaaaaa30f0
+  rdseed32  CPUID=0  EXECUTES  CF=1:51607 CF=0:148393  CF1-but-zero:0  sample=0x00000000100e909e
+  rdseed64  CPUID=0  EXECUTES  CF=1:38339 CF=0:161661  CF1-but-zero:0  sample=0xfe01db3e1697e17e
+##### /proc/cpuinfo rdseed flag: 16 CPUs
+##### RESTORE (set)
+cpu0   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu1   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu2   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu3   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu4   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu5   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu6   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu7   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu8   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu9   msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu10  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu11  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu12  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu13  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu14  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu15  msr before=00000001f1bb97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+##### AFTER (show)
+cpu0   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu1   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu2   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu3   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu4   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu5   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu6   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu7   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu8   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu9   msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu10  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu11  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu12  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu13  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu14  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+cpu15  msr before=00000001f1bf97a9 after=00000001f1bf97a9 cpuid7.eax=00000001 ebx=f1bf97a9 rdseed=1
+##### PROBE after restore
+cpuid_free_probe: attempt RDRAND/RDSEED ignoring CPUID
+  CPUID advertises: RDRAND=1 RDSEED=1  (200000 samples/form)
+  rdrand16  CPUID=1  EXECUTES  CF=1:200000 CF=0:0  CF1-but-zero:2  sample=0xaaaaaaaaaaaa016f
+##### dmesg msr lines
+[193648.102266] msr: Write to unrecognized MSR 0xc0011002 by rdseed_mask_tog (pid: 4970).
+[193648.102270] msr: See https://git.kernel.org/pub/scm/linux/kernel/git/tip/tip.git/about for details.

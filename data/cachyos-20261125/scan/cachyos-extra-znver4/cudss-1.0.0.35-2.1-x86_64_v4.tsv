@@ -1,0 +1,1 @@
+cudss-1.0.0.35-2.1-x86_64_v4	usr/lib/libcudss.so.1.0.0	<cudssLoggerForceDisable@@libcudss.so.1>:	rdrand	%eax	32	1

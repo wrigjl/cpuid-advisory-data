@@ -1,0 +1,1 @@
+cargo-binstall-1.27.0-1.1-x86_64_v4	usr/bin/cargo-binstall	<.text>:	rdrand	%rcx	64	1

@@ -1,0 +1,2 @@
+emby-theater-3.0.21-3.1-x86_64_v4	usr/lib/emby-theater/emby-theater	<_ZN2v88internal8compiler17JSHeapCopyReducer6brokerEv@@Base>:	rdrand	%rdx	64	1
+emby-theater-3.0.21-3.1-x86_64_v4	usr/lib/emby-theater/emby-theater	<_ZN2v88internal8compiler17JSHeapCopyReducer6brokerEv@@Base>:	rdrand	%rcx	64	1

@@ -1,0 +1,2 @@
+python-pyvex-10.0.6-1.1-x86_64_v4	usr/lib/python3.14/site-packages/pyvex/lib/libpyvex.so	<amd64g_dirtyhelper_RDRAND@@Base>:	rdrand	%r11d	32	0
+python-pyvex-10.0.6-1.1-x86_64_v4	usr/lib/python3.14/site-packages/pyvex/lib/libpyvex.so	<amd64g_dirtyhelper_RDSEED@@Base>:	rdseed	%r11d	32	0

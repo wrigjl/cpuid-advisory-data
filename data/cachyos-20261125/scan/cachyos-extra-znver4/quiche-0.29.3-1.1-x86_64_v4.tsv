@@ -1,0 +1,2 @@
+quiche-0.29.3-1.1-x86_64_v4	usr/lib/libquiche.so	<quiche_version_is_supported@@Base>:	rdrand	%rdx	64	1
+quiche-0.29.3-1.1-x86_64_v4	usr/lib/libquiche.so	<quiche_version_is_supported@@Base>:	rdrand	%rcx	64	1

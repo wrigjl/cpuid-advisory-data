@@ -1,0 +1,44 @@
+# linux-firmware amd-ucode/README history, family 1Ah model 44h
+# and Turin C1 (1Ah/02h/1) entries, retrieved 2026-10-15.
+# Method: GitLab API commit list for path amd-ucode/README
+# (projects/kernel-firmware%2Flinux-firmware, 23 commits), then each
+# revision's README fetched raw and grepped for "Model=0x44" and
+# "Model=0x02 Stepping=0x01".  Printed only when those lines change.
+# Family=0x19 lines are Zen 3/4 parts, matched by the same grep.
+
+2022-08-10 89ec6198f13d Add amd-ucode README file
+2024-11-21 48bb90cceb88 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404107 Length=5568 bytes
+2025-07-07 331eac914440 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+2025-07-29 3768c184de68 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b002151 Length=14368 bytes
+2025-10-30 e637542fa8b9 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b00215a Length=14368 bytes
+2025-11-13 6167e5566900 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b00215a Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x00: Patch=0x0b404035 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x01: Patch=0x0b404108 Length=14368 bytes
+2025-12-02 2b318c8e4159 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b002161 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x00: Patch=0x0b404035 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x01: Patch=0x0b404108 Length=14368 bytes
+2026-04-16 8c0d4738ee35 linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b002162 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x00: Patch=0x0b404035 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x01: Patch=0x0b404108 Length=14368 bytes
+2026-07-24 5dbe9737a58f linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b002175 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x00: Patch=0x0b404035 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x01: Patch=0x0b404108 Length=14368 bytes
+2026-09-23 de45f8bef2ce linux-firmware: Update AMD cpu microcode
+      Family=0x19 Model=0x44 Stepping=0x01: Patch=0x0a404108 Length=5568 bytes
+      Family=0x1a Model=0x02 Stepping=0x01: Patch=0x0b00217B Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x00: Patch=0x0b404035 Length=14368 bytes
+      Family=0x1a Model=0x44 Stepping=0x01: Patch=0x0b404108 Length=14368 bytes

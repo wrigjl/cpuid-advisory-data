@@ -1,0 +1,15 @@
+# GCC -march feature macros for RDSEED/RDRND, kiriko, 2026-12-15T02:58:31Z
+gcc (Debian 14.2.0-19) 14.2.0
+model name	: 13th Gen Intel(R) Core(TM) i5-13600H
+## gcc -march=M -dM -E -xc /dev/null | grep RDSEED/RDRND
+-march=znver1                          __RDRND__ __RDSEED__ 
+-march=znver2                          __RDRND__ __RDSEED__ 
+-march=znver3                          __RDRND__ __RDSEED__ 
+-march=znver4                          __RDRND__ __RDSEED__ 
+-march=znver5                          __RDRND__ __RDSEED__ 
+-march=x86-64-v3                       
+-march=x86-64-v4                       
+-march=znver4 -mno-rdrnd -mno-rdseed   
+-march=native                          __RDRND__ __RDSEED__ 
+## -march=native resolves to:
+-march=alderlake -march=native -mrdrnd -mrdseed 

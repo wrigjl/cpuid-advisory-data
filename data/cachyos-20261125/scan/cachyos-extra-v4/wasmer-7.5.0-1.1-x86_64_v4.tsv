@@ -1,0 +1,2 @@
+wasmer-7.5.0-1.1-x86_64_v4	usr/lib/libwasmer.so.7.5.0	<wat2wasm@@Base>:	rdrand	%rcx	64	1
+wasmer-7.5.0-1.1-x86_64_v4	usr/bin/wasmer	<.text>:	rdrand	%rcx	64	1

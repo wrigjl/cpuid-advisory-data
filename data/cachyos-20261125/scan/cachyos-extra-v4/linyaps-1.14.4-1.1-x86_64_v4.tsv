@@ -1,0 +1,5 @@
+linyaps-1.14.4-1.1-x86_64_v4	usr/lib/linglong/ll-init	<_ZNSt12_GLOBAL__N_1L12__x86_rdrandEPv>:	rdrand	%eax	32	0
+linyaps-1.14.4-1.1-x86_64_v4	usr/lib/linglong/ll-init	<_ZNSt12_GLOBAL__N_1L12__x86_rdseedEPv>:	rdseed	%eax	32	0
+linyaps-1.14.4-1.1-x86_64_v4	usr/lib/linglong/ll-init	<_ZNSt12_GLOBAL__N_1L12__x86_rdseedEPv>:	rdseed	%eax	32	0
+linyaps-1.14.4-1.1-x86_64_v4	usr/lib/linglong/ll-init	<_ZNSt12_GLOBAL__N_1L19__x86_rdseed_rdrandEPv>:	rdseed	%eax	32	0
+linyaps-1.14.4-1.1-x86_64_v4	usr/lib/linglong/ll-init	<_ZNSt12_GLOBAL__N_1L19__x86_rdseed_rdrandEPv>:	rdseed	%eax	32	0

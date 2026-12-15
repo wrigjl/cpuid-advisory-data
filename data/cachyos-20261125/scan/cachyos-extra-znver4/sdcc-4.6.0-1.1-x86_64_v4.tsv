@@ -1,0 +1,5 @@
+sdcc-4.6.0-1.1-x86_64_v4	usr/bin/sdcc	<.text>:	rdrand	%eax	32	1
+sdcc-4.6.0-1.1-x86_64_v4	usr/bin/sdcc	<.text>:	rdseed	%eax	32	1
+sdcc-4.6.0-1.1-x86_64_v4	usr/bin/sdcc	<.text>:	rdseed	%eax	32	1
+sdcc-4.6.0-1.1-x86_64_v4	usr/bin/sdcc	<.text>:	rdseed	%eax	32	1
+sdcc-4.6.0-1.1-x86_64_v4	usr/bin/sdcc	<.text>:	rdseed	%eax	32	1

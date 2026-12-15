@@ -1,0 +1,5 @@
+apparmor-4.1.8-2.1-x86_64_v4	usr/bin/apparmor_parser	<.text>:	rdrand	%eax	32	1
+apparmor-4.1.8-2.1-x86_64_v4	usr/bin/apparmor_parser	<.text>:	rdseed	%eax	32	1
+apparmor-4.1.8-2.1-x86_64_v4	usr/bin/apparmor_parser	<.text>:	rdseed	%eax	32	1
+apparmor-4.1.8-2.1-x86_64_v4	usr/bin/apparmor_parser	<.text>:	rdseed	%eax	32	1
+apparmor-4.1.8-2.1-x86_64_v4	usr/bin/apparmor_parser	<.text>:	rdseed	%eax	32	1

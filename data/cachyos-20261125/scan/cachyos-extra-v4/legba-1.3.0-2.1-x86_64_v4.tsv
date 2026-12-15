@@ -1,0 +1,2 @@
+legba-1.3.0-2.1-x86_64_v4	usr/bin/legba	<.text>:	rdrand	%r10	64	1
+legba-1.3.0-2.1-x86_64_v4	usr/bin/legba	<.text>:	rdseed	%r10	64	1

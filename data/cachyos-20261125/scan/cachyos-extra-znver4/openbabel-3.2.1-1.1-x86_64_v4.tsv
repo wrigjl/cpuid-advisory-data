@@ -1,0 +1,5 @@
+openbabel-3.2.1-1.1-x86_64_v4	usr/lib/libopenbabel.so.8.0.0	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdrand	%eax	32	0
+openbabel-3.2.1-1.1-x86_64_v4	usr/lib/libopenbabel.so.8.0.0	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+openbabel-3.2.1-1.1-x86_64_v4	usr/lib/libopenbabel.so.8.0.0	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+openbabel-3.2.1-1.1-x86_64_v4	usr/lib/libopenbabel.so.8.0.0	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0
+openbabel-3.2.1-1.1-x86_64_v4	usr/lib/libopenbabel.so.8.0.0	<_ZNSt13basic_ostreamIwSt11char_traitsIwEElsEPKv@@Base>:	rdseed	%eax	32	0

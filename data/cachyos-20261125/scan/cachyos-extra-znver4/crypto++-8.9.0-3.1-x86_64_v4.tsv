@@ -1,0 +1,4 @@
+crypto++-8.9.0-3.1-x86_64_v4	usr/lib/libcryptopp.so.8.9.0	<_ZN8CryptoPP6RDRAND13GenerateBlockEPhm@@Base>:	rdrand	%rax	64	0
+crypto++-8.9.0-3.1-x86_64_v4	usr/lib/libcryptopp.so.8.9.0	<_ZN8CryptoPP6RDRAND13GenerateBlockEPhm@@Base>:	rdrand	%rax	64	0
+crypto++-8.9.0-3.1-x86_64_v4	usr/lib/libcryptopp.so.8.9.0	<_ZN8CryptoPP6RDSEED13GenerateBlockEPhm@@Base>:	rdseed	%rax	64	0
+crypto++-8.9.0-3.1-x86_64_v4	usr/lib/libcryptopp.so.8.9.0	<_ZN8CryptoPP6RDSEED13GenerateBlockEPhm@@Base>:	rdseed	%rax	64	0

@@ -1,0 +1,10 @@
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdrand	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%edx	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-gpucomp.so.620.73.04	<nvGetCompilerInterface@@Base>:	rdseed	%edx	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdrand	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%edx	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%eax	32	1
+lib32-nvidia-utils-620.73.04-1-x86_64_v4	usr/lib32/libnvidia-tileiras.so.620.73.04	<nvTileIRCompileProgram@@Base>:	rdseed	%edx	32	1

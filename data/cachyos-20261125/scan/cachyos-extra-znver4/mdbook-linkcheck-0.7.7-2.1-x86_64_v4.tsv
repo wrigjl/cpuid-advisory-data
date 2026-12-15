@@ -1,0 +1,2 @@
+mdbook-linkcheck-0.7.7-2.1-x86_64_v4	usr/bin/mdbook-linkcheck	<.text>:	rdrand	%r10	64	1
+mdbook-linkcheck-0.7.7-2.1-x86_64_v4	usr/bin/mdbook-linkcheck	<.text>:	rdseed	%r10	64	1

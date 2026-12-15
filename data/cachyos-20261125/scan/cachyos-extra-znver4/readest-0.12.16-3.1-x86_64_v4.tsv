@@ -1,0 +1,2 @@
+readest-0.12.16-3.1-x86_64_v4	usr/share/Readest/libcef.so	<cef_execute_process@@Base-0x4705b0>:	rdrand	%rdx	64	1
+readest-0.12.16-3.1-x86_64_v4	usr/share/Readest/libcef.so	<cef_execute_process@@Base-0x4705b0>:	rdrand	%rcx	64	1
